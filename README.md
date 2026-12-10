@@ -93,14 +93,12 @@ Alvo: `http://<IP_DO_ALVO>:3000` (ex.: `http://172.18.0.3:3000`).
 | **Testing access** | Active allowed | Idem — passive-only não explora nada |
 | **Security context** | (vazio) | Lab simples, sem WAF/compliance a declarar |
 | **Authenticated access** | (vazio) | A Fase 05 testa o login sem precisar de credencial prévia |
-| **Phases** | `05 · 06 · 08 · 20 · 22` | Auth, injeção, acesso, verificação e relatório. **Evite a Fase 01** (recon profundo) para não entrar em loop na SPA |
+| **Phases** | `05 · 06 · 08 · 20 · 22` (livre escolha) | Auth, injeção, acesso, verificação e relatório. **Evite a Fase 01** (recon profundo) para não entrar em loop na SPA |
 | **Severity filter** | Low, Medium, High, Critical | Marca tudo que interessa; deixa Info de fora |
 | **Provider profile** | o perfil que contém a sua API key | Precisa casar com o Model |
 | **Model** | o modelo do mesmo provedor (ex.: `gpt-4o`, `deepseek-v4-pro`) | Perfil e modelo precisam bater, senão dá erro de "API key" / "model parameter" |
 | **Reasoning effort** | low ou medium | low = mais rápido/barato |
 
-> **Dica:** se ao retomar um scan aparecer `401 — You didn't provide an API key`, **re-cole a chave
-> no perfil ativo e salve** (o campo mascarado nem sempre reenvia o segredo após um resume).
 
 ### 5.1. Instrução personalizada (campo Instruction)
 
