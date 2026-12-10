@@ -4,8 +4,7 @@ Demonstração prática de um **pentester autônomo movido por LLM** (Xalgorix) 
 aplicação web intencionalmente vulnerável (OWASP Juice Shop), em laboratório Docker isolado.
 
 Trabalho da disciplina de **Segurança da Informação** (UFRN / IMD). A proposta: usar uma
-**IA para atacar um sistema** — a LLM é o *motor do ataque* e o Juice Shop é o *alvo*
-(a LLM nunca é o alvo).
+**LLM como motor para atacar um sistema**.
 
 ---
 
